@@ -16,26 +16,32 @@ Hewan 3D kecil yang tinggal di desktop Windows. Ia mengejar kursormu, bisa dielu
 
 ## Pilih temanmu
 
-| Karakter | Ciri khas |
-|---|---|
-| 🐱 **Kucing** | Mengeong saat diklik |
-| 🐲 **Naga Mini** | Terbang rendah sambil mengepakkan sayap |
-| 🐶 **Anjing** | Ekornya hampir tidak pernah berhenti bergoyang |
-| 🐰 **Kelinci** | Bergerak dengan melompat |
-| 🦊 **Rubah** | Ekor lebat berujung putih |
-| 🔥 **Kurama** | Lima ekor mini saat Bayi, sembilan sejak Remaja |
-| 🫖 **Shukaku** | Tanuki di dalam teko, tutupnya memantul saat berjalan |
+| Karakter | Ciri khas | Jurus saat Dewasa |
+|---|---|---|
+| 🐱 **Kucing** | Mengeong saat diklik | Lempar ikan |
+| 🐲 **Naga Mini** | Terbang rendah sambil mengepakkan sayap | Semburan api |
+| 🐶 **Anjing** | Ekornya hampir tidak pernah berhenti bergoyang | Lempar tulang |
+| 🐰 **Kelinci** | Bergerak dengan melompat | Lempar wortel |
+| 🦊 **Rubah** | Ekor lebat berujung putih | Api biru |
+| 🔥 **Kurama** | Lima ekor mini saat Bayi, sembilan sejak Remaja | Bola energi |
+| 🫖 **Shukaku** | Tanuki di dalam teko, tutupnya memantul saat berjalan | Badai pasir |
 
 Semuanya bisa memakai 14 pilihan warna, termasuk Pelangi yang berganti sendiri.
 
 ## Yang bisa dilakukan
 
-- **Elus dan klik:** matanya terpejam saat dielus, dan ia melompat saat diklik.
-- **Beri makan dan minum:** kalau lapar atau haus, jalannya melambat.
+- **Elus dan klik:** matanya terpejam saat dielus, dan ia melompat sambil bersuara saat diklik.
+- **Beri makan dan minum:** klik kanan hewannya. Kalau lapar atau haus, jalannya melambat.
 - **Lempar bola benang:** ia mengejar dan menepaknya selama 10 detik.
 - **Bersihkan pupnya:** muncul beberapa saat setelah makan, cukup diklik.
 - **Lihat ia tumbuh:** Remaja setelah 15 menit, Dewasa setelah 60 menit bermain.
-- **Geser panel status:** taruh di mana saja, posisinya diingat.
+- **Pelihara dua sekaligus:** pet kedua berjalan di sampingnya, dan mereka berkejaran saat kursor diam.
+- **Biarkan ia tidur:** setelah kursor diam 3 menit, ia menguap lalu mendengkur.
+- **Fokus bersama:** timer 25/5 menit, ia duduk tenang selama kamu bekerja.
+- **Diingatkan beristirahat** setiap 45 menit memakai komputer.
+- **Beri nama, geser, atau sembunyikan** panel statusnya.
+
+Saat ada game, video, atau presentasi layar penuh, ia bersembunyi sendiri. Lewat menu Pengaturan, ia juga bisa dibuka otomatis saat Windows menyala.
 
 Klikmu tetap tembus ke aplikasi lain, kecuali tepat di hewan, pup, atau panel status. Monitor kedua juga bisa dijelajahi.
 
@@ -55,6 +61,6 @@ Setelah berjalan, klik kanan ikon Cat Cursor di dekat jam untuk membuka semua me
 
 ## Kredit
 
-Dibuat dengan [Electron](https://www.electronjs.org) dan [Three.js](https://threejs.org). Suara meow: "Sweet kitty meow" dari [Mixkit](https://mixkit.co/free-sound-effects/cat/).
+Dibuat dengan [Electron](https://www.electronjs.org) dan [Three.js](https://threejs.org). Suara meow: "Sweet kitty meow" dari [Mixkit](https://mixkit.co/free-sound-effects/cat/). Suara karakter lain berlisensi CC0 dari OpenGameArt: ["dog barking mono"](https://opengameart.org/content/dog-barking-mono) oleh Brandon Morris, serta ["80 CC0 creature SFX"](https://opengameart.org/content/80-cc0-creature-sfx) dan [seri keduanya](https://opengameart.org/content/80-cc0-creture-sfx-2) oleh rubberduck.
 
 Kurama dan Shukaku terinspirasi dari *Naruto* karya Masashi Kishimoto. Ini proyek penggemar dan tidak berafiliasi dengan pemegang haknya.
