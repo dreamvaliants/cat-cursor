@@ -36,7 +36,7 @@ Semuanya bisa memakai 14 pilihan warna, termasuk Pelangi yang berganti sendiri.
 - **Bersihkan pupnya:** muncul beberapa saat setelah makan, cukup diklik.
 - **Lihat ia tumbuh:** Remaja setelah 15 menit, Dewasa setelah 60 menit bermain.
 - **Pelihara dua sekaligus:** pet kedua berjalan di sampingnya, dan mereka berkejaran saat kursor diam.
-- **Biarkan ia tidur:** setelah kursor diam 3 menit, ia menguap lalu mendengkur.
+- **Biarkan ia tidur:** setelah kursor diam 3 menit, rumah kecil muncul di pojok layar dan ia tidur di dalamnya. Rumahnya hilang lagi saat ia bangun.
 - **Fokus bersama:** timer 25/5 menit, ia duduk tenang selama kamu bekerja.
 - **Diingatkan beristirahat** setiap 45 menit memakai komputer.
 - **Beri nama, geser, atau sembunyikan** panel statusnya.
