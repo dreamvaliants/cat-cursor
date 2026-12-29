@@ -25,12 +25,17 @@ Hewan 3D kecil yang tinggal di desktop Windows. Ia mengejar kursormu, bisa dielu
 | 🦊 **Rubah** | Ekor lebat berujung putih | Api biru |
 | 🔥 **Kurama** | Lima ekor mini saat Bayi, sembilan sejak Remaja | Bola energi |
 | 🫖 **Shukaku** | Tanuki di dalam teko, tutupnya memantul saat berjalan | Badai pasir |
+| 😺 **Kucing Imut** | Kepala besar, mata hijau berkilau | Lempar ikan |
+| 🦊 **Rubah Imut** | Kaki dan ujung telinga hitam | Api biru |
+| 🦉 **Burung Hantu** | Terbang saat mengejar kursor | Lempar bintang |
 
 Semuanya bisa memakai 14 pilihan warna, termasuk Pelangi yang berganti sendiri.
 
 ## Yang bisa dilakukan
 
-- **Elus dan klik:** matanya terpejam saat dielus, dan ia melompat sambil bersuara saat diklik.
+- **Elus dan klik:** matanya terpejam saat dielus. Setiap klik memainkan gerakan lain: melambai, berputar, menari, salto, dan seterusnya.
+- **Klik atau seret file:** ia lari ke file atau foldernya, lalu menariknya dengan cakar atau gigitan. File aslinya tidak disentuh.
+- **Mengetik tanpa terhalang:** ia menyingkir ke pojok dan menjadi transparan, lalu kembali saat mouse digerakkan.
 - **Beri makan dan minum:** klik kanan hewannya. Kalau lapar atau haus, jalannya melambat.
 - **Lempar bola benang:** ia mengejar dan menepaknya selama 10 detik.
 - **Bersihkan pupnya:** muncul beberapa saat setelah makan, cukup diklik.
@@ -61,6 +66,6 @@ Setelah berjalan, klik kanan ikon Cat Cursor di dekat jam untuk membuka semua me
 
 ## Kredit
 
-Dibuat dengan [Electron](https://www.electronjs.org) dan [Three.js](https://threejs.org). Suara meow: "Sweet kitty meow" dari [Mixkit](https://mixkit.co/free-sound-effects/cat/). Suara karakter lain berlisensi CC0 dari OpenGameArt: ["dog barking mono"](https://opengameart.org/content/dog-barking-mono) oleh Brandon Morris, serta ["80 CC0 creature SFX"](https://opengameart.org/content/80-cc0-creature-sfx) dan [seri keduanya](https://opengameart.org/content/80-cc0-creture-sfx-2) oleh rubberduck.
+Dibuat dengan [Electron](https://www.electronjs.org) dan [Three.js](https://threejs.org). Model Kucing Imut, Rubah Imut, dan Burung Hantu: [Free Low-Poly Animals](https://github.com/Vuena/free-low-poly-animals-cc0) oleh Vuena (CC0). Suara meow: "Sweet kitty meow" dari [Mixkit](https://mixkit.co/free-sound-effects/cat/). Suara Burung Hantu dibuat sendiri, dan suara karakter lain berlisensi CC0 dari OpenGameArt: ["dog barking mono"](https://opengameart.org/content/dog-barking-mono) oleh Brandon Morris, serta ["80 CC0 creature SFX"](https://opengameart.org/content/80-cc0-creature-sfx) dan [seri keduanya](https://opengameart.org/content/80-cc0-creture-sfx-2) oleh rubberduck.
 
 Kurama dan Shukaku terinspirasi dari *Naruto* karya Masashi Kishimoto. Ini proyek penggemar dan tidak berafiliasi dengan pemegang haknya.
