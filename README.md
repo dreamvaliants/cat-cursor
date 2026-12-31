@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/poster.png" alt="Poster Cat Cursor: kelinci, anjing, kucing, Kurama, Shukaku, rubah, dan naga mini memandangi kursor besar" width="100%">
+  <img src="assets/poster.png" alt="Poster Cat Cursor: tujuh hewan berbulu; dua duduk di atas jendela, satu diangkat kursor, empat duduk di taskbar" width="100%">
 </p>
 
 <p align="center">
@@ -7,48 +7,47 @@
   <img src="https://img.shields.io/badge/Windows-64--bit-2a1812?style=for-the-badge" alt="Windows 64-bit">
 </p>
 
-Hewan 3D kecil yang tinggal di desktop Windows. Ia mengejar kursormu, bisa dielus dan diberi makan, lalu tumbuh dari Bayi sampai Dewasa.
+Hewan 3D berbulu yang hidup di taskbar dan di atas jendela Windows. Mereka bisa dielus, diangkat, diberi makan, dan punya kemauan sendiri.
 
 <p align="center">
-  <img src="assets/demo.gif" alt="Simulasi: kucing mengejar kursor, melompat saat diklik, lalu berganti menjadi Kurama dan naga" width="720">
+  <img src="assets/demo.gif" alt="Simulasi: kucing dielus sampai telentang, diangkat ke atas jendela, ikut saat jendelanya digeser, bernyanyi bersama, lalu anjing memakan berkas" width="720">
 </p>
 <p align="center"><sub>Simulasi yang dibuat dari model dan gerakan asli aplikasi.</sub></p>
 
 ## Pilih temanmu
 
-| Karakter | Ciri khas | Jurus saat Dewasa |
-|---|---|---|
-| 🐱 **Kucing** | Mengeong saat diklik | Lempar ikan |
-| 🐲 **Naga Mini** | Terbang rendah sambil mengepakkan sayap | Semburan api |
-| 🐶 **Anjing** | Ekornya hampir tidak pernah berhenti bergoyang | Lempar tulang |
-| 🐰 **Kelinci** | Bergerak dengan melompat | Lempar wortel |
-| 🦊 **Rubah** | Ekor lebat berujung putih | Api biru |
-| 🔥 **Kurama** | Lima ekor mini saat Bayi, sembilan sejak Remaja | Bola energi |
-| 🫖 **Shukaku** | Tanuki di dalam teko, tutupnya memantul saat berjalan | Badai pasir |
-| 😺 **Kucing Imut** | Kepala besar, mata hijau berkilau | Lempar ikan |
-| 🦊 **Rubah Imut** | Kaki dan ujung telinga hitam | Api biru |
-| 🦉 **Burung Hantu** | Terbang saat mengejar kursor | Lempar bintang |
+| Karakter | Siapa dia |
+|---|---|
+| 🐱 **Oyen** | Kucing oren bermata hijau |
+| 🐱 **Mochi** | Kucing belang tiga |
+| 🐱 **Kopi** | Kucing siam bermata biru |
+| 🐈‍⬛ **Arang** | Kucing hitam berblangkon yang bertapa 108 tarikan napas setiap hari |
+| 🐶 **Bolu** | Anjing shiba |
+| 🐰 **Cilok** | Kelinci abu-abu |
+| 🦊 **Rubi** | Rubah |
 
-Semuanya bisa memakai 14 pilihan warna, termasuk Pelangi yang berganti sendiri.
+Sampai empat hewan bisa tampil bersamaan, dalam lima pilihan ukuran.
 
 ## Yang bisa dilakukan
 
-- **Elus dan klik:** matanya terpejam saat dielus. Setiap klik memainkan gerakan lain: melambai, berputar, menari, salto, dan seterusnya.
-- **Klik atau seret file:** ia lari ke file atau foldernya, lalu menariknya dengan cakar atau gigitan. File aslinya tidak disentuh.
-- **Mengetik tanpa terhalang:** ia menyingkir ke pojok dan menjadi transparan, lalu kembali saat mouse digerakkan.
-- **Beri makan dan minum:** klik kanan hewannya. Kalau lapar atau haus, jalannya melambat.
-- **Lempar bola benang:** ia mengejar dan menepaknya selama 10 detik.
-- **Bersihkan pupnya:** muncul beberapa saat setelah makan, cukup diklik.
-- **Lihat ia tumbuh:** Remaja setelah 15 menit, Dewasa setelah 60 menit bermain.
-- **Pelihara dua sekaligus:** pet kedua berjalan di sampingnya, dan mereka berkejaran saat kursor diam.
-- **Biarkan ia tidur:** setelah kursor diam 3 menit, rumah kecil muncul di pojok layar dan ia tidur di dalamnya. Rumahnya hilang lagi saat ia bangun.
-- **Fokus bersama:** timer 25/5 menit, ia duduk tenang selama kamu bekerja.
-- **Diingatkan beristirahat** setiap 45 menit memakai komputer.
-- **Beri nama, geser, atau sembunyikan** panel statusnya.
+- **Elus:** gosokkan kursor pelan di badannya. Ia mendengkur, rebahan, lalu telentang.
+- **Angkat:** tekan dan seret. Badannya melar dulu sebelum lepas. Letakkan di atas jendela, dan ia ikut saat jendelanya digeser.
+- **Goda dengan kursor:** putar kursor mengelilinginya, serbu, atau diamkan di depan mulutnya. Semuanya memancing gerakan berbeda dari 17 gerakan kartun dan 11 gerakan meme.
+- **Dengarkan musik bersama:** ia berjoget mengikuti ketukan, atau makan popcorn saat kamu menonton film.
+- **Nyanyikan lirik Spotify:** baris lirik yang sedang berjalan muncul di balon ucapannya. Awalnya mati; nyalakan lewat menu **Kebiasaan**.
+- **Beri makan:** ikan dari menu, atau berkas yang ingin kamu buang. Ia selalu bertanya dulu, dan berkasnya masuk Recycle Bin.
+- **Pelihara beberapa sekaligus:** mereka saling menyundul, menjilat, berkejaran, dan tidur berdua.
+- **Fokus:** semua hewan duduk tenang selama satu jam.
+- **Sembunyikan:** tekan `Ctrl+Alt+C`. Saat ada game, video, atau presentasi layar penuh, mereka bersembunyi sendiri.
 
-Saat ada game, video, atau presentasi layar penuh, ia bersembunyi sendiri. Lewat menu Pengaturan, ia juga bisa dibuka otomatis saat Windows menyala.
+Klikmu tetap tembus ke aplikasi lain, kecuali tepat di badan hewan. Monitor kedua juga bisa dijelajahi.
 
-Klikmu tetap tembus ke aplikasi lain, kecuali tepat di hewan, pup, atau panel status. Monitor kedua juga bisa dijelajahi.
+## Privasi
+
+- Aplikasi tidak membaca keyboard dan tidak memakai mikrofon.
+- Untuk berjoget, hanya keras-pelannya suara komputer yang dihitung. Tidak ada yang direkam.
+- Kalau lirik Spotify dinyalakan, judul, penyanyi, dan panjang lagu yang sedang diputar dikirim ke [LRCLIB](https://lrclib.net) untuk mencari liriknya. Tidak perlu login Spotify. Tidak semua lagu punya lirik.
+- Aplikasi memeriksa GitHub untuk versi baru setiap kali dibuka.
 
 ## Unduh
 
@@ -66,6 +65,6 @@ Setelah berjalan, klik kanan ikon Cat Cursor di dekat jam untuk membuka semua me
 
 ## Kredit
 
-Dibuat dengan [Electron](https://www.electronjs.org) dan [Three.js](https://threejs.org). Model Kucing Imut, Rubah Imut, dan Burung Hantu: [Free Low-Poly Animals](https://github.com/Vuena/free-low-poly-animals-cc0) oleh Vuena (CC0). Suara meow: "Sweet kitty meow" dari [Mixkit](https://mixkit.co/free-sound-effects/cat/). Suara Burung Hantu dibuat sendiri, dan suara karakter lain berlisensi CC0 dari OpenGameArt: ["dog barking mono"](https://opengameart.org/content/dog-barking-mono) oleh Brandon Morris, serta ["80 CC0 creature SFX"](https://opengameart.org/content/80-cc0-creature-sfx) dan [seri keduanya](https://opengameart.org/content/80-cc0-creture-sfx-2) oleh rubberduck.
+Dibuat dengan [Electron](https://www.electronjs.org), [Three.js](https://threejs.org), dan [Blender](https://www.blender.org). Semua model dibuat sendiri. Lirik dari [LRCLIB](https://lrclib.net). Suara meow: "Sweet kitty meow" dari [Mixkit](https://mixkit.co/free-sound-effects/cat/). Suara anjing, kelinci, dan rubah berlisensi CC0 dari OpenGameArt: ["dog barking mono"](https://opengameart.org/content/dog-barking-mono) oleh Brandon Morris dan ["80 CC0 creature SFX"](https://opengameart.org/content/80-cc0-creature-sfx) oleh rubberduck.
 
-Kurama dan Shukaku terinspirasi dari *Naruto* karya Masashi Kishimoto. Ini proyek penggemar dan tidak berafiliasi dengan pemegang haknya.
+Proyek ini tidak berafiliasi dengan Spotify.
