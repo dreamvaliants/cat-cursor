@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/poster.png" alt="Poster Cat Cursor: tujuh hewan berbulu; dua duduk di atas jendela, satu diangkat kursor, empat duduk di taskbar" width="100%">
+  <img src="assets/poster.png" alt="Poster Cat Cursor: enam belas hewan berbulu; enam duduk di atas jendela, satu diangkat kursor, sembilan duduk di taskbar" width="100%">
 </p>
 
 <p align="center">
@@ -25,14 +25,28 @@ Hewan 3D berbulu yang hidup di taskbar dan di atas jendela Windows. Mereka bisa 
 | 🐶 **Bolu** | Anjing shiba |
 | 🐰 **Cilok** | Kelinci abu-abu |
 | 🦊 **Rubi** | Rubah |
+| 🦖 **Pandan** | T-rex yang mengaum sampai temannya kaget |
+| 🐢 **Klepon** | Kura-kura yang bersembunyi dan meluncur di dalam tempurungnya |
+| 🐘 **Bakpao** | Gajah yang menyemprot air dan meniup terompet dengan belalainya |
+| 🦆 **Nastar** | Bebek yang berenang di kolam karet |
+| 🐍 **Cabe** | Ular yang menari di bakul |
+| 🐯 **Balado** | Harimau yang menerkam dan mengasah cakar |
+| 🐔 **Tahu** | Ayam yang bertelur sampai menetas |
+| 🐹 **Onde** | Hamster yang menimbun kuaci di pipi dan lari di kincir |
+| 🪳 **Dodol** | Kecoa yang bisa terbang |
 
 Sampai empat hewan bisa tampil bersamaan, dalam lima pilihan ukuran.
+
+<p align="center">
+  <img src="assets/keahlian.png" alt="Keahlian khas: T-rex mengaum, kura-kura mengintip dari tempurung, gajah mengangkat belalai, bebek di kolam karet, ular di bakul, harimau mengasah cakar, ayam dan telurnya yang menetas, hamster di kincir, kecoa terbang, dan Arang memukul gong" width="100%">
+</p>
 
 ## Yang bisa dilakukan
 
 - **Elus:** gosokkan kursor pelan di badannya. Ia mendengkur, rebahan, lalu telentang.
 - **Angkat:** tekan dan seret. Badannya melar dulu sebelum lepas. Letakkan di atas jendela, dan ia ikut saat jendelanya digeser.
 - **Goda dengan kursor:** putar kursor mengelilinginya, serbu, atau diamkan di depan mulutnya. Semuanya memancing gerakan berbeda dari 17 gerakan kartun dan 11 gerakan meme.
+- **Minta keahlian khasnya:** klik kanan hewannya, lalu pilih **Keahlian Khas**. Sembilan hewan terbaru punya dua, dan Arang punya tujuh ritual.
 - **Dengarkan musik bersama:** ia berjoget mengikuti ketukan, atau makan popcorn saat kamu menonton film.
 - **Nyanyikan lirik Spotify:** hewan-hewanmu bergiliran menyanyikan baris lirik yang sedang berjalan. Awalnya mati; nyalakan lewat menu **Kebiasaan**.
 - **Beri makan:** ikan dari menu, atau berkas yang ingin kamu buang. Ia selalu bertanya dulu, dan berkasnya masuk Recycle Bin.
@@ -65,6 +79,6 @@ Setelah berjalan, klik kanan ikon Cat Cursor di dekat jam untuk membuka semua me
 
 ## Kredit
 
-Dibuat dengan [Electron](https://www.electronjs.org), [Three.js](https://threejs.org), dan [Blender](https://www.blender.org). Semua model dibuat sendiri. Lirik dari [LRCLIB](https://lrclib.net). Suara meow: "Sweet kitty meow" dari [Mixkit](https://mixkit.co/free-sound-effects/cat/). Suara anjing, kelinci, dan rubah berlisensi CC0 dari OpenGameArt: ["dog barking mono"](https://opengameart.org/content/dog-barking-mono) oleh Brandon Morris dan ["80 CC0 creature SFX"](https://opengameart.org/content/80-cc0-creature-sfx) oleh rubberduck.
+Dibuat dengan [Electron](https://www.electronjs.org), [Three.js](https://threejs.org), dan [Blender](https://www.blender.org). Semua model dibuat sendiri. Lirik dari [LRCLIB](https://lrclib.net). Suara meow: "Sweet kitty meow" dari [Mixkit](https://mixkit.co/free-sound-effects/cat/). Suara anjing, kelinci, dan rubah berlisensi CC0 dari OpenGameArt: ["dog barking mono"](https://opengameart.org/content/dog-barking-mono) oleh Brandon Morris dan ["80 CC0 creature SFX"](https://opengameart.org/content/80-cc0-creature-sfx) oleh rubberduck. Suara sembilan hewan terbaru disintesis di dalam aplikasi.
 
 Proyek ini tidak berafiliasi dengan Spotify.
