@@ -34,7 +34,7 @@ Sampai empat hewan bisa tampil bersamaan, dalam lima pilihan ukuran.
 - **Angkat:** tekan dan seret. Badannya melar dulu sebelum lepas. Letakkan di atas jendela, dan ia ikut saat jendelanya digeser.
 - **Goda dengan kursor:** putar kursor mengelilinginya, serbu, atau diamkan di depan mulutnya. Semuanya memancing gerakan berbeda dari 17 gerakan kartun dan 11 gerakan meme.
 - **Dengarkan musik bersama:** ia berjoget mengikuti ketukan, atau makan popcorn saat kamu menonton film.
-- **Nyanyikan lirik Spotify:** baris lirik yang sedang berjalan muncul di balon ucapannya. Awalnya mati; nyalakan lewat menu **Kebiasaan**.
+- **Nyanyikan lirik Spotify:** hewan-hewanmu bergiliran menyanyikan baris lirik yang sedang berjalan. Awalnya mati; nyalakan lewat menu **Kebiasaan**.
 - **Beri makan:** ikan dari menu, atau berkas yang ingin kamu buang. Ia selalu bertanya dulu, dan berkasnya masuk Recycle Bin.
 - **Pelihara beberapa sekaligus:** mereka saling menyundul, menjilat, berkejaran, dan tidur berdua.
 - **Fokus:** semua hewan duduk tenang selama satu jam.
